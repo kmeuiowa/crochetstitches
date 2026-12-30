@@ -14,3 +14,4 @@ This collection started as a project for an Information Organization class at th
 
 ## About the Creator
 Kaitlyn picked crocheting up as a hobby her freshman year of college and now enjoys all types of fiber arts. She is currently studying Library and Information Science at the University of Iowa. This project blends her interests in fiber arts and librarianship.
+
